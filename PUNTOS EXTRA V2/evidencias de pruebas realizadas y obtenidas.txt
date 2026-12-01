@@ -1,0 +1,137 @@
+e: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.698 V
+Corriente: 1.906 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.840 V
+Corriente: 0.488 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.698 V
+Corriente: 1.906 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.698 V
+Corriente: 1.906 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.735 V
+Corriente: 1.539 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.698 V
+Corriente: 1.906 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.698 V
+Corriente: 1.906 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.866 V
+Corriente: 0.229 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.698 V
+Corriente: 1.906 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.889 V
+Corriente: 0.000 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.698 V
+Corriente: 1.906 A
+--------------------------------
+ECG: 338
+Electrodos: CONECTADOS
+ACS712 - Voltaje: 2.698 V
+Corriente: 1.906 A
